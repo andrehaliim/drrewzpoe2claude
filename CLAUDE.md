@@ -20,6 +20,10 @@ A static snapshot of the user's character taken from Path of Building (PoE2). It
 - Its "Sumber data" section names the PoB build file and API response it was generated from. Refresh the snapshot from those rather than from the user's description.
 - Its "Catatan" section lists the PoB config the numbers were calculated with (enemy level, resistance penalty, which conditional buffs and charges are off) and known oddities. Read it before judging defenses or comparing numbers. If the enemy level there is far below the character's current area level, the defensive numbers are too optimistic; if it is the PoB default of 82, they are too pessimistic.
 
+## memory/ and pob/
+
+When working on a PC without the user's auto-memory for this folder, read `memory/MEMORY.md` and the notes it links to at the start of a session: they are a copy of that memory as of 2026-12-27. The matching PoB build is `pob/act5-version1.xml`.
+
 ## Rules
 
 - Use only data the user exported themselves (PoB, screenshots, stash notes). Never suggest or use tools that read game memory or automate input; they violate the game's terms of service.

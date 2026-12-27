@@ -1,0 +1,10 @@
+- [PoE2 trade site access](poe2-trade-site-access.md) — use Claude in Chrome (built-in browser hits Cloudflare); trade2 API tips, pDPS at 20% quality
+- [Dagger upgrade search](dagger-upgrade-search.md) — DONE 2026-12-22: Havoc Slicer (main, equipped) + Corpse Edge (offhand)
+- [PoB headless calc](pob-headless-calc.md) — run PoB engine from a scratch copy to compare supports/gear with exact numbers
+- [Armour and ring search](armour-ring-search.md) — 2026-12-23, level 44: DONE: Vortex Grasp + Mind Loop rings, Victory Touch gloves bought (5 ex)
+- [Prospero coin search](prospero-coin-search.md) — 2026-12-24: DONE, coin for slot 2 bought; 2026-12-27: slot 1 also DONE (Mag of Ailments + Red Support, replaces Back Stab and Temper Weapon)
+- [Level 48 Spirit and tree plan](level48-spirit-tree-plan.md) — 2026-12-24: DONE: Withering Presence lv 10 (65 Int) + Leeching Toxins; level 51 + Tempest Clasp amulet done (Dex margin only 4 for Herald of Plague); next quality 20%, fire rune; ignore The Vile Knight
+- [Cobra Lash + Ethereal Knives plan](cobra-lash-ethereal-plan.md) — 2026-12-24: DONE, Dread Band (Unset Ring) equipped; Impale rules; character.md and upgrade.md updated
+- [Level 53 tree plan](level53-tree-plan.md) — 2026-12-26: 6 spare points -> 3 Physical Damage + Shatter Palm + Staggering Palm + Attack Damage (+29% / +32% poison); DONE in 26des.xml; act 4 = penalty -30 (PoB import wrongly guesses -40); notes updated; next: fire rune, helmet
+- [Act 5 gear plan](act5-gear-plan.md) — 2026-12-27, level 58: DONE, 5 items equipped (poison 40.0k with new coin, EHP 5.5k, res 75/75/75/0); penalty -50; notes updated; next: Viper Strike 14, chaos res
+- [Eclipse trial](eclipse-trial.md) — 2026-12-27: Eclipse replaces Shadow Extraction, user is testing it in game; ask for results, notes in upgrade.md
