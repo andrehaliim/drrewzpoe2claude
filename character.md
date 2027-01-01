@@ -335,7 +335,7 @@ Dibanding Briskwrap (level 70, kondisi Energy Shield mati, melawan musuh level 7
 - **Stone Charm sudah terpasang** (slot 1): aktif saat terkena Stun dan memberi kebal stun selama 3 detik (poe2db).
 - **Pemulihan saat dikeroyok kecil:** life regen 14,2 per detik, tanpa leech dan tanpa life on hit. Yang ada hanya Leeching Toxins: 3% maximum Life (sekitar 68) tiap membunuh musuh yang Poisoned. Life flask sudah diperbaiki 1 Januari 2027, 17:50: sekitar 2.248 life dalam 3 detik, berbanding 996 dalam 5 detik dengan flask lama (keduanya termasuk Flask Life amount +30% dari quest).
 - **Patokan kepekaan (level 70, hit rata-rata):** quality 20% di helmet, gloves, dan boots menaikkan EHP physical 5.055 ke 5.263 (+4,1%), Chakra of Thought ke 5.480 (+8,4%), dan helmet hybrid contoh (armour total 1.308) ke 5.762 (+14%).
-- Rencana berikutnya ada di "Langkah berikutnya (level 71)" di `upgrade.md`.
+- Rencana berikutnya ada di `upgrade.md` (roadmap menuju build Shadowonehit). Untuk pertahanan, langkah terbesarnya Morior Invictus di tahap 2.
 
 ### Dengan The Vile Knight (tidak dipakai, hanya perbandingan)
 
@@ -883,9 +883,9 @@ Perubahan dari import 1 Januari 2027, 13:41 ke 17:20 (level 70 ke 71):
 - **Tree diubah 1 Januari 2027 (import 17:20), 1 poin, poin 13 rencana:** Armour Break and Physical Damage (Break 10% increased Armour, 6% increased Physical Damage), awal jalur Material Solidification. Poison DPS 73.868 ke 74.734 melawan boss (+1,2%).
 - **Tree diubah 1 Januari 2027 (import 13:41), 1 poin, persis poin 12 rencana:** Poison Damage kedua (10% increased Magnitude of Poison). Perkiraan 31 Desember untuk poin ini saja: Poison DPS 66.232 ke 69.356 melawan boss (+4,7%). Sisa kenaikan ke 73.868 berasal dari Viper Strike level 15.
 - **Tree diubah 31 Desember 2026, 2 poin, persis poin 10 dan 11 rencana:** Attribute diisi Intelligence (107 ke 112) dan Poison Damage (10% increased Magnitude of Poison). Dengan jewel yang sama, Poison DPS naik 63.108 ke 66.232 melawan boss (+5,0%) dan 45.345 ke 47.589 melawan musuh biasa (+4,9%).
-- **Poin berikutnya (level 72 ke atas):** selesaikan jalur Material Solidification (3 poin lagi: Physical Damage, Armour Break and Physical Damage, lalu Material Solidification), Poison DPS 74.734 ke 82.280 melawan boss (+10,1%). Sesudah itu Chakra of Thought (4 poin): Total EHP 7.426 ke 8.060 (+8,5%) dan Poison DPS ke 87.446. Usulan sebelumnya mendahulukan Chakra of Thought, tapi jalur ini sudah dimulai dan body armour sudah diganti. Rinciannya ada di "Rencana 20 poin dari level 65" di `upgrade.md`.
+- **Poin berikutnya (level 72 ke atas, diubah 1 Januari 2027):** ikuti `upgrade.md`. Target akhirnya sekarang tree Shadowonehit (`shadowonehit.md`), jadi jalur Material Solidification dan Chakra of Thought tidak dilanjutkan. Yang pertama: refund 8 node lemah untuk Crippling Toxins (Poison DPS 74.734 ke 86.619 melawan boss, +15,9%), lalu Lasting Toxins dan Stacking Toxins.
 - Riwayat level 67 (import 30 Desember 2026, 00:15): 90 poin terpakai, naik 9 dari 81. Asalnya: 3 poin yang belum dipakai di level 65, 2 poin dari level 66 dan 67, dan 4 poin lain yang tidak terlihat sumbernya di import (kemungkinan dari quest). PoB tidak menunjukkan apakah masih ada poin yang belum dipakai, jadi cek di game.
-- **Tree diubah 30 Desember 2026 (import 00:15), 9 poin, persis poin 1–9 di "Rencana 20 poin dari level 65" (`upgrade.md`):**
+- **Tree diubah 30 Desember 2026 (import 00:15), 9 poin, persis poin 1–9 di "Rencana 20 poin dari level 65" (versi lama `upgrade.md`, git commit 5e210b7):**
   - Tiga Attribute diisi Intelligence (92 ke 107) dan satu Attribute diisi Strength (68 ke 73).
   - Attack Damage (10% increased Attack Damage), node berikutnya dengan stat yang sama (di PoB bernama "Poison Damage"), lalu notable **Honed Blade** (15% increased Accuracy Rating, 50% increased Damage with Hits against Rare and Unique Enemies).
   - Poison Duration (10% increased Poison Duration), lalu notable **Infused Edge** (15% increased Poison Duration, Recover 2% of maximum Mana on kill against enemies affected by Necrotic Poison).

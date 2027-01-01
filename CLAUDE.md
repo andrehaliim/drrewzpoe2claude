@@ -20,6 +20,13 @@ A static snapshot of the user's character taken from Path of Building (PoE2). It
 - Its "Sumber data" section names the PoB build file and API response it was generated from. Refresh the snapshot from those rather than from the user's description.
 - Its "Catatan" section lists the PoB config the numbers were calculated with (enemy level, resistance penalty, which conditional buffs and charges are off) and known oddities. Read it before judging defenses or comparing numbers. If the enemy level there is far below the character's current area level, the defensive numbers are too optimistic; if it is the PoB default of 82, they are too pessimistic.
 
+## shadowonehit.md and upgrade.md
+
+The user's end-game target (decided 2027-01-01) is the same build as the character Shadowonehit.
+
+- `shadowonehit.md` is the reference for that build: gear, skills, passive tree, how it works, prices. Read it before giving any build, gear, skill, or passive advice, and say so when a suggestion is not part of that build.
+- `upgrade.md` is the staged roadmap from the current character to that build. Follow its order: some parts of the target build make the character weaker until the supporting gear is in place.
+
 ## memory/ and pob/
 
 When working on a PC without the user's auto-memory for this folder, read `memory/MEMORY.md` and the notes it links to at the start of a session: they are a copy of that memory as of 2026-12-27. The matching PoB build is `pob/act5-version1.xml`.
