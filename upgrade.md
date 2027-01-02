@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| Posisi sekarang | Level 71, 94 passive point, 4 dari 8 poin ascendancy (`01jan.xml`, 1 Januari 2027) |
+| Posisi sekarang | Level 72, 94 passive point terpakai dan 1 belum, 4 dari 8 poin ascendancy (`02jan.xml`, 2 Januari 2027, 10:43). **Tahap 1 sebagian besar selesai** |
 | Versi | PoE2 1.0.0c, league Conquerors of Wraeclast, PoB 0.28.1 |
 | Disusun ulang | 1 Januari 2027. Rencana lama dan riwayat level 35–71 dihapus dari file ini, tapi masih ada di git commit 5e210b7 |
 
-Semua angka, kecuali disebut lain: Pinnacle boss level 67, penalty -60%, 3 stack Withered, tanpa Despair, Intimidate, dan War Banner. Dasarnya **Poison DPS 74.734, Hit DPS 8.487, Total EHP 7.426, EHP physical 5.055** (hit rata-rata 248, musuh biasa level 70).
+Semua angka, kecuali disebut lain: Pinnacle boss level 67, penalty -60%, 3 stack Withered, tanpa Despair, Intimidate, dan War Banner. Dasar persentasenya kondisi 17:50: **Poison DPS 74.734, Hit DPS 8.487, Total EHP 7.426, EHP physical 5.055** (hit rata-rata 248, musuh biasa level 70). Kondisi terbaru (2 Januari 2027, 10:43): **Poison DPS 137.028, Hit DPS 8.660, Total EHP 7.393, EHP physical 5.314**. Dengan Despair, Intimidate, dan War Banner: 262.438.
 
 ## Aturan supaya arah build tidak berubah
 
@@ -20,8 +20,9 @@ Semua angka, kecuali disebut lain: Pinnacle boss level 67, penalty -60%, 3 stack
 
 | Tahap | Level | Isi utama | Poison DPS, boss | Total EHP | EHP physical |
 |---|---|---|---|---|---|
-| Sekarang | 71 | — | 74.734 | 7.426 | 5.055 |
-| 1 | 71–72 | Socket ke-5, rune gloves, gem 16, quality, Crippling Toxins | 121.981 (+63%) | 7.470 | 5.098 |
+| Dasar (17:50) | 71 | — | 74.734 | 7.426 | 5.055 |
+| **Sekarang (2 Jan, 10:43)** | 72 | Socket ke-5, Demon Nails, rune gloves, Crippling Toxins, Chimeric Loop, support level V | **137.028 (+83%)** | 7.393 (-0,4%) | 5.314 |
+| 1, rencana awal | 71–72 | Socket ke-5, rune gloves, gem 16, quality, Crippling Toxins | 121.981 (+63%) | 7.470 | 5.098 |
 | 2a | 72–80 | Lasting dan Stacking Toxins, gem 18, gear masih sama | 181.566 (+143%) | 7.884 | 5.375 |
 | 2b | 72–80 | Dua dagger, gloves, dan Morior Invictus | 367.220 (+391%) | 12.248 (+65%) | 10.106 |
 | 3 | 80–90 | Amulet Eternal Rage dengan 30 Rage, Time-Lost Emerald | 566.977 (+659%) | 11.142 (+50%) | 9.921 |
@@ -29,18 +30,37 @@ Semua angka, kecuali disebut lain: Pinnacle boss level 67, penalty -60%, 3 stack
 | 5 | 99 | Item mewah | 9.031.597 | 15.846 | 13.401 |
 
 - **Angka tahap 2b dan 3 memakai gear contoh buatan,** bukan item dari trade site, dengan satu Soul Core of Tacati per dagger. Kalau dagger-nya punya 2 socket, tahap 2b jadi 420.133. Modnya ditulis di tahap masing-masing. Pakai sebagai perkiraan arah.
+- Baris tahap 2a dan 2b dihitung sebelum Demon Nails dibeli, jadi belum memuat gloves itu. Hitung ulang sebelum membeli gear tahap 2.
 - Dengan 10 stack Withered (sekarang 3), Poison DPS tahap 3 naik sekitar 30% lagi.
 - Baris tahap 5 adalah Shadowonehit dengan kondisi hitungan yang sama (3 Withered, tanpa Rage dan charge).
 
 ## Tahap 1: sekarang (level 71–72)
 
-Urut dari yang paling menguntungkan. Persentase dihitung sendiri-sendiri dari dasar.
+### Sisa langkah (diperbarui 2 Januari 2027, 10:43)
+
+Persentase dihitung sendiri-sendiri dari kondisi 2 Januari 2027, 10:43. Selain itu, pakai 1 poin passive yang tersisa untuk Attribute 60505 (Intelligence), langkah pertama ke Lasting Toxins. Urutan node sampai level 78 ada di tahap 2.
+
+| No. | Langkah | Efek | Catatan |
+|---|---|---|---|
+| 1 | Viper Strike ke gem level 17 (bisa sejak level 72) | Poison +13,3% (level 16: +6,1%) | Uncut Skill Gem XVII. Mana per detik 41,6 ke 50,5 (regen 51,7) |
+| 2 | Quality 20% di helmet, gloves, dan boots | Total EHP +4,2%, EHP physical +4,8% | Armourer's Scrap. Gloves sudah 3% |
+| 3 | Despair ke gem level 16 | Mempan sampai musuh level 76 (tier 12) | Intelligence 117, butuh 116. Kerjakan sebelum masuk tier 9 |
+| 4 | Dagger baru pengganti Loath Etcher, lalu Maelström Etcher (tahap 2) | +3 Melee saja sekitar Poison +20% | Loath Etcher dulu, karena tidak punya +Level of all Melee Skills |
+| 5 | Menabung untuk Morior Invictus (tahap 2) | Lihat tahap 2 | Sekitar 6 Divine. Setelah kedua dagger, karena user sudah tidak gampang mati dikeroyok (2 Januari 2027) |
+
+Sudah selesai: nomor 1, 2, dan 3 di tabel rencana awal. Gloves diganti **Demon Nails** (12 Exalted), yang tidak ada di build target dan nanti diganti gloves +2 Melee di tahap 2. Akibatnya fire turun ke 56% dan lightning ke 49%, lalu **Chimeric Loop** (15 Exalted, menggantikan Corpse Finger) menaikkannya ke 60% dan 71%. Ring ini juga sementara.
+
+**Jangan ganti Greater Body Rune dengan rune resistance:** Total EHP naik 3,9%, tapi EHP physical turun 3%.
+
+### Rencana awal
+
+Urut dari yang paling menguntungkan. Persentase dihitung sendiri-sendiri dari dasar (17:50).
 
 | No. | Langkah | Efek | Biaya dan catatan |
 |---|---|---|---|
-| 1 | Socket ke-5 Viper Strike, isi **Swift Affliction II** | Poison +23,9% | Perfect Jeweller's Orb sekitar 5,4 Chaos. Gem-nya tercatat masih disimpan |
-| 2 | Refund 8 node lemah, ambil **Crippling Toxins** | Poison +15,9%, hit -11,1%, Total EHP -0,9% | Gold. Rinciannya di bawah |
-| 3 | Rune gloves: **Courtesan Mannan's Rune of Cruelty** | Poison +9,0%, Total EHP -2,7% | Sekitar 0,5 Chaos. Menggantikan Body Rune (60 life) |
+| 1 (selesai) | Socket ke-5 Viper Strike, isi **Swift Affliction II** | Poison +23,9% | Perfect Jeweller's Orb sekitar 5,4 Chaos. Gem-nya tercatat masih disimpan |
+| 2 (selesai) | Refund 8 node lemah, ambil **Crippling Toxins** | Poison +15,9%, hit -11,1%, Total EHP -0,9% | Gold. Rinciannya di bawah |
+| 3 (selesai) | Rune gloves: **Courtesan Mannan's Rune of Cruelty** | Poison +9,0%, Total EHP -2,7% | Sekitar 0,5 Chaos. Menggantikan Body Rune (60 life) |
 | 4 | Viper Strike ke **gem level 16** | Poison +6,1% | Uncut Skill Gem XVI. Mana cost 28 ke 31 |
 | 5 | Quality 20% di helmet, gloves, dan boots | Total EHP +3,9% | Armourer's Scrap |
 | 6 | Intimidate sebelum masuk kerumunan | Total EHP +12%, EHP physical +14% | Gratis, skill sudah ada |
@@ -49,7 +69,7 @@ Urut dari yang paling menguntungkan. Persentase dihitung sendiri-sendiri dari da
 
 **Tambahan pilihan:** Soul Core of Tacati di kedua dagger (sekitar 5,7 Chaos per buah) memberi Poison +13,3% dan hit -8,6%. Rune tidak bisa dipindah ke dagger baru, jadi lebih hemat menunggu dagger tahap 2.
 
-### Refund pertama
+### Refund pertama (selesai 1 Januari 2027, 22:26)
 
 - **Lepas (8 poin):** Intelligence 42379, Attack Area 55829 dan 21142, From the Shadows 63064, node 7294 (awal Material Solidification), Tenfold Attacks 25971, Attack Speed 50635, Careful Planning 34233.
 - **Ambil (8 poin), sesuai urutan jalur:** Attribute 26598 (Intelligence), 32701 (Dexterity), 29517 (Intelligence), 65009 (Strength), Poison Damage 35644, Faster Poison 45193, Poison Damage 4083, **Crippling Toxins 43677**.
@@ -70,6 +90,23 @@ Urut dari yang paling menguntungkan. Persentase dihitung sendiri-sendiri dari da
 
 Kolom terakhir dihitung setelah refund tahap 1 (86.619), tanpa langkah tahap 1 yang lain.
 
+**Pilihan di node Attribute (diputuskan 2 Januari 2027):**
+
+| Level | Node | Pilih |
+|---|---|---|
+| 72 | Attribute 60505 | Intelligence |
+| 73 | Attribute 28050 | Dexterity |
+| 74 | Attribute 63888 | Dexterity |
+| 75 | Attribute 35901 | Dexterity |
+| 76–77 | Poison Damage 6951, 23608 | — |
+| 78 | **Lasting Toxins 61741** | — |
+
+- **Alasannya:** Loath Etcher memberi +28 Dexterity dan Maelström Etcher +17 Intelligence. Tanpa keduanya, Dexterity tinggal 80 (butuh 92) dan Intelligence 100 (butuh 103). Dengan 1 Intelligence dan 3 Dexterity jadi 95 dan 105, jadi kedua dagger bisa diganti dagger tanpa attribute.
+- Kalau dagger barunya sudah punya minimal 12 Dexterity, node Dexterity yang belum diambil boleh diganti ke Intelligence.
+- Kalau Loath Etcher diganti sebelum ketiga node Dexterity diambil, dagger barunya harus punya minimal 12 Dexterity, berkurang 5 per node yang sudah diambil.
+- **Gem yang terbatas attribute:** Herald of Plague tetap di level 13 (level 14 butuh 103 Dexterity). Despair level 16 butuh 116 Intelligence, jadi setelah Maelström Etcher dilepas kurang 11.
+- Build target memilih Strength, Intelligence, Dexterity, dan Intelligence di keempat node ini. Sesuaikan lagi setelah gear target terpasang.
+
 ### Gem
 
 Viper Strike level 17 di karakter level 72, dan level 18 di level 78. Naikkan Despair, Withering Presence, dan Herald of Plague bersamaan kalau attribute cukup.
@@ -85,7 +122,7 @@ Viper Strike level 17 di karakter level 72, dan level 18 di level 78. Naikkan De
    - Syaratnya ringan: level 65 dan 41 di ketiga attribute, jadi sudah bisa dipakai sekarang.
    - Cari tiga mod yang sama dengan target: all Attributes, global defence, dan all Elemental Resistances per socket terisi. Mod socket-nya acak, jadi cek sebelum membeli.
    - Isi 4 socket dengan Greater Body Rune (+75 life per buah). Di Drrewz sekarang: Total EHP +46% dan EHP physical 5.055 ke 9.298 (+84%), dan ketiga elemental resistance jadi 75%.
-   - Kalau masih sering mati dikeroyok hit physical, dahulukan item ini sebelum dagger.
+   - Urutannya setelah kedua dagger, karena user sudah tidak gampang mati dikeroyok (2 Januari 2027). Dahulukan lagi kalau mulai sering mati di Waystone yang lebih tinggi.
 3. **Gloves dengan +2 to Level of all Melee Skills,** life 120 atau lebih, Magnitude of Ailments, dan chaos resistance. Pasang Rune of Cruelty lagi.
 4. **Ring dengan mana leech** (Unset Ring, karena slot skill-nya dipakai). Dengan dagger dan gem baru, pemakaian mana naik ke sekitar 92 per detik, sedangkan mana regen hanya 54. Beli bersama dagger, bukan sesudahnya. Mod pendamping: Adds Physical Damage, life, chaos resistance.
 
@@ -244,7 +281,7 @@ Berlaku sampai tahap 3. Setelah Blasphemy terpasang, langkah Despair hilang.
 
 | Gem level | Level karakter | Despair mempan sampai musuh level | Intelligence untuk Despair |
 |---|---|---|---|
-| 14 (sekarang) | 58 | 72 (Waystone tier 8) | 103 |
+| 14 (sekarang) | 58 | 72 (Waystone tier 8) | 103 (dimiliki: 117) |
 | 15 | 64 | 74 | 113 |
 | 16 | 66 | 76 | 116 |
 | 17 | 72 | 78 | 126 |
@@ -272,16 +309,16 @@ Berlaku sampai tahap 3. Setelah Blasphemy terpasang, langkah Despair hilang.
 
 **Batas lain**
 
-- **Attribute** yang dibutuhkan sekarang: 67 Strength, 92 Dexterity, 103 Intelligence. Yang dimiliki: 73 / 103 / 112. Build target butuh 157 di ketiganya.
+- **Attribute** yang dibutuhkan sekarang: 67 Strength, 92 Dexterity, 103 Intelligence. Yang dimiliki: 92 / 108 / 117. Dari Strength itu, 24 berasal dari Chimeric Loop. Build target butuh 157 di ketiganya.
 - **Mana:** tiap +1 level skill menambah sekitar 5 mana per detik. Pada +10 level pemakaiannya 99 per detik, hampir dua kali mana regen sekarang.
-- **Energy Shield jangan sampai 0** selama Immaterial dan Shimmering masih dipakai. Keduanya butuh Energy Shield, dan sekarang sumbernya hanya boots.
-- **Resistance:** fire 71%, cold 75%, lightning 66%, chaos 0%. Jumlahkan ulang tiap ganti gear.
+- **Energy Shield jangan sampai 0** selama Immaterial dan Shimmering masih dipakai. Keduanya butuh Energy Shield, dan sekarang sumbernya boots dan gloves (total 216).
+- **Resistance:** fire 60%, cold 75%, lightning 71%, chaos 0% (22:39). Jumlahkan ulang tiap ganti gear.
 - **Trade:** cari lewat Instant Buyout saja.
 
 ## Yang belum diverifikasi
 
-- [ ] **Keluhan mati dikeroyok hit physical.** Belum dikonfirmasi apakah sudah teratasi dengan Woe Sanctuary. Kalau belum, Morior Invictus maju ke urutan pertama.
-- [ ] **Gold untuk refund 8 node.** Cek di layar refund sebelum memulai.
+- [x] **Keluhan mati dikeroyok hit physical.** Teratasi, dikonfirmasi user 2 Januari 2027.
+- [x] **Gold untuk refund 8 node.** Selesai 1 Januari 2027. Jumlah gold-nya tidak dicatat.
 - [ ] **Poin weapon set.** Belum dicek di game berapa yang tersedia dan bagaimana build target memakai set 2.
 - [ ] **Jumlah socket dagger.** Kedua dagger target punya 2 socket dan Corrupted, sedangkan dagger Drrewz 1. Cari tahu apakah socket kedua hanya bisa didapat dari Corrupted.
 - [ ] **Mana leech dan life leech.** Angkanya per detik tidak terbaca dari PoB. Uji di game apakah mana cukup melawan boss.

@@ -9,12 +9,43 @@ Snapshot sementara dari Path of Building (PoE2). Angka di sini statis dan akan u
 | Nama | Drrewz |
 | Class | Shadow |
 | Ascendancy | Assassin (API: `Shadow1`) |
-| Level | 71 |
+| Level | 72 |
 | League | Conquerors of Wraeclast |
-| Experience | 408.727.411 (import 1 Januari 2027, 17:50) |
+| Experience | 440.484.601 (import 2 Januari 2027, 10:43) |
 | Versi game (API) | 1.0.1 |
 | Tahap | Endgame (campaign selesai, dikonfirmasi user 30 Desember 2026) |
-| Waktu snapshot | 1 Januari 2027, 17:50 (level 71: life flask diganti ke Ultimate Life Flask, selain itu sama dengan 17:20). Snapshot sebelumnya: 1 Januari 2027, 17:20 (level 71: body armour Woe Sanctuary menggantikan Briskwrap, 1 passive point baru, Whispers of the Damned level 15, trap di weapon swap diganti, panel karakter di game dicocokkan, dan kondisi "Have Energy Shield" di PoB dinyalakan). Snapshot sebelumnya: 1 Januari 2027, 13:41 (level 70: Viper Strike dan Viper's Bite level 15, Withering Presence level 14, mana flask diganti, 1 passive point baru ke Poison Damage kedua, dan ketahanan melawan hit pure physical dihitung), 31 Desember 2026, 11:08 (level 69: jewel Oblivion Ichor, Heavy Swing di socket ke-4 Dagger Stab, 2 passive point baru ke Intelligence dan Poison Damage, Cobra Lash dan Shroud level 14), 30 Desember 2026, 00:15 (level 67, masuk endgame: 9 passive point baru sampai Honed Blade dan Infused Edge, Despair dan Intimidate level 14, Dagger Stab level 16, mana flask diganti, dan hitungan pindah ke musuh level 67 dengan penalty -60%), 28 Desember 2026, 23:43 (level 65: 3 passive point baru ke Intelligence, Finish the Job, dan Critical Damage; Despair level 13, Viper Strike dan Viper's Bite level 14, War Banner level 13, kedua flask diganti; 3 passive point belum dipakai), 28 Desember 2026, 00:43 (level 61), 27 Desember 2026, 23:00, 22:27, dan 21:09 (level 59), 18:24 (level 58) |
+| Waktu snapshot | **2 Januari 2027, 10:43** (level 72: Heightened Curse di Despair, Chaos Mastery di Withering Presence dan Herald of Plague, Pursuit III di Dagger Stab, Viper's Bite quality 20%; 1 passive point belum dipakai). Snapshot sebelumnya: 1 Januari 2027, 22:39 (level 71: ring Chimeric Loop menggantikan Corpse Finger, selain itu sama dengan 22:26). Snapshot sebelumnya: 1 Januari 2027, 22:26 (level 71: gloves Demon Nails dengan Rune of Cruelty, Swift Affliction II di socket ke-5 Viper Strike, dan 8 passive point dipindah ke jalur Crippling Toxins). Snapshot sebelumnya: 1 Januari 2027, 17:50 (level 71: life flask diganti ke Ultimate Life Flask, selain itu sama dengan 17:20). Snapshot sebelumnya: 1 Januari 2027, 17:20 (level 71: body armour Woe Sanctuary menggantikan Briskwrap, 1 passive point baru, Whispers of the Damned level 15, trap di weapon swap diganti, panel karakter di game dicocokkan, dan kondisi "Have Energy Shield" di PoB dinyalakan). Snapshot sebelumnya: 1 Januari 2027, 13:41 (level 70: Viper Strike dan Viper's Bite level 15, Withering Presence level 14, mana flask diganti, 1 passive point baru ke Poison Damage kedua, dan ketahanan melawan hit pure physical dihitung), 31 Desember 2026, 11:08 (level 69: jewel Oblivion Ichor, Heavy Swing di socket ke-4 Dagger Stab, 2 passive point baru ke Intelligence dan Poison Damage, Cobra Lash dan Shroud level 14), 30 Desember 2026, 00:15 (level 67, masuk endgame: 9 passive point baru sampai Honed Blade dan Infused Edge, Despair dan Intimidate level 14, Dagger Stab level 16, mana flask diganti, dan hitungan pindah ke musuh level 67 dengan penalty -60%), 28 Desember 2026, 23:43 (level 65: 3 passive point baru ke Intelligence, Finish the Job, dan Critical Damage; Despair level 13, Viper Strike dan Viper's Bite level 14, War Banner level 13, kedua flask diganti; 3 passive point belum dipakai), 28 Desember 2026, 00:43 (level 61), 27 Desember 2026, 23:00, 22:27, dan 21:09 (level 59), 18:24 (level 58) |
+
+## Ringkasan terbaru (import 2 Januari 2027, 10:43)
+
+**Pakai tabel ini untuk angka terbaru.** Tabel di bagian Offense dan Defense di bawah masih dari import 17:20 dan 17:50, kecuali disebut lain. Config-nya sama: musuh level 67, Pinnacle boss, penalty -60%, 3 stack Withered, kedua coin ditambahkan, kondisi Energy Shield menyala, tanpa Despair, Intimidate, dan War Banner kecuali disebut.
+
+| Stat | 17:50 | 22:03 (gloves, rune, socket ke-5) | 22:26 (setelah refund) | 22:39 (Chimeric Loop) | 2 Jan, 10:43 (support level V, level 72) |
+|---|---|---|---|---|---|
+| Poison DPS, Pinnacle boss | 74.734 | 116.996 (+57%) | **131.985 (+77%)** | **137.028 (+83%)** | 137.028 (+83%) |
+| Poison DPS, musuh biasa | 53.802 | 84.310 | **95.038 (+77%)** | **98.676 (+83%)** | 98.676 (+83%) |
+| Poison DPS, boss, kedua debuff | 99.104 | 155.146 | **175.023** | **181.711** | **190.647 (+92%)** |
+| Poison DPS, boss, kedua debuff dan banner | 133.930 | 210.575 | **240.892 (+80%)** | **250.136 (+87%)** | **262.438 (+96%)** |
+| Poison DPS, musuh biasa, kedua debuff dan banner | 113.463 | 178.570 | **204.061 (+80%)** | **211.885 (+87%)** | **228.071 (+101%)** |
+| Hit DPS Viper Strike, boss | 8.487 | 9.439 | 8.391 (-1%) | 8.660 (+2%) | 8.660 (+2%) |
+| Hit DPS Dagger Stab, boss | 26.510 | — | 26.298 | 27.072 | 25.218, atau **34.695** dalam 4 detik setelah projectile kena |
+| Attack speed (dengan banner) | 1,65 (1,98) | 1,65 (1,98) | 1,49 (1,81) | 1,49 (1,81) | 1,49 (1,81) |
+| Durasi poison | 4,76 detik | 4,28 detik | 4,10 detik | 4,10 detik | 4,10 detik |
+| Mana terpakai per detik (dengan banner) | 46,2 (55,4) | 46,2 (55,3) | 41,6 (50,8) | 41,6 (50,8) | 41,6 (50,8) |
+| Mana / mana regen | 770 / 54,5 | 770 / 54,5 | 780 / 55,2 | 780 / 51,5 | 784 / 51,7 |
+| Life / Energy Shield | 2.260 / 81 | 2.303 / 216 | 2.292 / 216 | 2.349 / 216 | 2.361 / 220 |
+| Armour / evasion | 861 / 3.651 | 861 / 3.414 | 861 / 3.414 | 861 / 3.204 | 861 / 3.204 |
+| Total EHP, boss | 7.426 | 6.603 (-11%) | **6.573 (-11%)** | **7.352 (-1%)** | 7.393 (-0,4%) |
+| EHP physical, hit rata-rata level 70 | 5.055 | 5.353 | **5.329 (+5%)** | **5.281 (+4%)** | 5.314 (+5%) |
+| Fire / cold / lightning / chaos resistance | 71 / 75 / 66 / 0 | 56 / 75 / 49 / 0 | **56 / 75 / 49 / 0** | **60 / 75 / 71 / 0** | 60 / 75 / 71 / 0 |
+| Maximum hit physical / fire / cold / lightning / chaos | 2.424 / 7.316 / 8.361 / 6.327 / 2.301 | 2.602 / 5.360 / 8.996 / 4.665 / 2.411 | 2.591 / 5.336 / 8.957 / 4.644 / 2.400 | 2.648 / 5.965 / 9.161 / 8.016 / 2.457 | 2.664 / 6.002 / 9.218 / 8.066 / 2.471 |
+
+- **Lightning sudah diperbaiki** dari 49% ke 71% oleh Chimeric Loop. Yang paling rendah sekarang fire (60%) dan chaos (0%).
+- Total EHP per level musuh: level 65 = 7.642, level 70 = 7.049, level 72 = 6.941, level 75 = 6.636, level 80 = 6.357.
+- **Support level V (2 Januari 2027)** hanya terlihat selama debuff aktif: Heightened Curse menaikkan Poison DPS dengan Despair 4,9% melawan boss dan 7,6% melawan musuh biasa. Poison DPS tanpa debuff tidak berubah.
+- Dagger Stab tanpa projectile lebih dulu turun 7% (27.072 ke 25.218), karena Pursuit III menggantikan Rapid Attacks I. Setelah Cobra Lash atau Ethereal Knives kena, naik 28%.
+- Quality 20% di Viper's Bite menambah 1% kekuatan poison per 1% quality menurut data PoB. Hasil akhirnya belum dihitung.
+- Mana leech 7,61% dan +64 life per musuh yang mati dari Demon Nails tidak ikut dihitung.
 
 ## Offense
 
@@ -98,7 +129,7 @@ Dengan kedua debuff aktif:
   | 17 | 72 | 126 | 78 | tier 14 |
   | 18 | 78 | 137 | tanpa batas (poe2db menulis 0) | semua |
 
-  Intelligence sekarang 112, jadi level 15 kurang 1 dan level 16 kurang 4. Satu node Attribute diganti dari Dexterity ke Intelligence sudah cukup untuk keduanya: Intelligence 117, Dexterity 98 (Herald of Plague butuh 92), damage dan Total EHP tidak berubah (dihitung di engine). Pilihan lain: mengisi node Attribute baru (poin 17 rencana) dengan Intelligence. Dexterity tetap 103 setelah Briskwrap diganti Woe Sanctuary, karena keduanya memberi +21.
+  **Sejak import 22:26 Intelligence 117, jadi Despair level 15 dan 16 sudah bisa dipakai.** Sebelumnya: Intelligence 112, jadi level 15 kurang 1 dan level 16 kurang 4. Satu node Attribute diganti dari Dexterity ke Intelligence sudah cukup untuk keduanya: Intelligence 117, Dexterity 98 (Herald of Plague butuh 92), damage dan Total EHP tidak berubah (dihitung di engine). Pilihan lain: mengisi node Attribute baru (poin 17 rencana) dengan Intelligence. Dexterity tetap 103 setelah Briskwrap diganti Woe Sanctuary, karena keduanya memberi +21.
 - PoB memotong efek curse separuh melawan boss. Itu sebabnya Despair memberi +22% melawan boss dan +44% melawan musuh biasa.
 - Intimidate: musuh menerima 10% increased damage dan memberi 10% reduced damage selama 8 detik. Efeknya sama di semua level gem. Total EHP naik karena damage musuh berkurang.
 - Hit DPS hanya naik dari Intimidate. Dengan Despair saja, Hit DPS tetap 8.487 dan hanya poison yang naik.
@@ -356,18 +387,18 @@ Dihitung dari import level 48 (12:46).
 
 | Attribute | Nilai | Requirement |
 |---|---|---|
-| Strength | 73 | 67 (Woe Sanctuary). 12 support merah yang terpasang butuh 60, gem Intimidate level 14 butuh 57 |
-| Dexterity | 103 | 92 (Herald of Plague level 13; di level 12 butuh 82) |
-| Intelligence | 112 | 103 (Despair level 14 dan Withering Presence level 14). Despair level 13 butuh 92, Withering Presence level 10 butuh 65 |
+| Strength | 92 | 67 (Woe Sanctuary). 12 support merah yang terpasang butuh 60, gem Intimidate level 14 butuh 57 |
+| Dexterity | 108 | 92 (Herald of Plague level 13; di level 12 butuh 82) |
+| Intelligence | 117 | 103 (Despair level 14 dan Withering Presence level 14). Despair level 13 butuh 92, Withering Presence level 10 butuh 65 |
 
-Sisanya 6 Strength, 11 Dexterity, dan 9 Intelligence (import 1 Januari 2027, 17:20, cocok dengan panel di game). Sisa Strength turun dari 13 karena Woe Sanctuary butuh 67. Hitung ulang sebelum mengganti gear yang memberi attribute (Loath Etcher, Woe Sanctuary, Maelström Etcher, Hypnotic Halo, Ghoul Bond, Tempest Clasp) atau menaikkan level Herald of Plague, Withering Presence, Despair, dan Intimidate.
+Sisanya 25 Strength, 16 Dexterity, dan 14 Intelligence (import 1 Januari 2027, 22:39, dari PoB). Tanpa +24 Strength dari Chimeric Loop sisa Strength cuma 1. Di import 17:20 sisanya 6, 11, dan 9, cocok dengan panel di game. Sisa Strength turun dari 13 karena Woe Sanctuary butuh 67. Hitung ulang sebelum mengganti gear yang memberi attribute (Loath Etcher, Woe Sanctuary, Maelström Etcher, Hypnotic Halo, Ghoul Bond, Tempest Clasp) atau menaikkan level Herald of Plague, Withering Presence, Despair, dan Intimidate.
 
 - Tiap support merah menambah 5 ke kebutuhan Strength. Yang terpasang: Brutality II (3), Heavy Swing (3), Efficiency II (3), Prolonged Duration II (2, satu di War Banner), dan Tireless.
 - Clarity I di Withering Presence menambah 5 ke kebutuhan Intelligence untuk support. Belum dicek di game apakah kapasitas support Intelligence masih cukup.
-- Despair level 14 butuh 103 Intelligence, sekarang 112. Level 15 butuh 113 (kurang 1) dan level 16 butuh 116 (kurang 4).
+- Despair level 14 butuh 103 Intelligence, sekarang 117. Level 15 butuh 113 dan level 16 butuh 116, jadi keduanya sudah bisa dipakai.
 - Kalau Intelligence turun di bawah 103, Despair dan Withering Presence mati (Withering Presence level 14 butuh 103 sejak import 1 Januari 2027). Kalau Dexterity turun di bawah 92, Herald of Plague mati. Kalau Strength turun di bawah 67, Woe Sanctuary tidak bisa dipakai. Di bawah 57, Intimidate mati.
-- Pengganti gear harus membawa attribute yang hampir sama: Hypnotic Halo (+29 Intelligence) minimal 20, Maelström Etcher (+17 Intelligence) minimal 8, Loath Etcher (+28 Dexterity) minimal 17, Woe Sanctuary (+21 Dexterity) minimal 10, dan Ghoul Bond (+21 Strength) minimal 15.
-- Dexterity tanpa body armour yang sekarang tinggal 82. Herald of Plague butuh 92.
+- Pengganti gear harus membawa attribute yang hampir sama: Hypnotic Halo (+29 Intelligence) minimal 15, Maelström Etcher (+17 Intelligence) minimal 3, Loath Etcher (+28 Dexterity) minimal 12, Woe Sanctuary (+21 Dexterity) minimal 5, dan Chimeric Loop (+24 Strength) tidak boleh dilepas bersama Ghoul Bond (+21 Strength). Kalau hanya salah satu yang dilepas, Strength masih cukup (71 atau 68 dari 67).
+- Dexterity tanpa body armour yang sekarang tinggal 87. Herald of Plague butuh 92.
 
 ## Equipment
 
@@ -640,8 +671,23 @@ Sisanya 6 Strength, 11 Dexterity, dan 9 Intelligence (import 1 Januari 2027, 17:
 - Rune (Bonded): +40 to maximum Life
 - Rune (Bonded): +40 to maximum Mana
 
-### Gloves — Victory Touch (Spined Bracers, Rare, ilvl 58)
+### Gloves — Demon Nails (Opulent Gloves, Rare, ilvl 82)
 
+- Dibeli 1 Januari 2027 seharga 12 Exalted (Instant Buyout, fee 33.291 gold), menggantikan Victory Touch
+- Energy Shield 65, quality 3%
+- Requirement: level 70, Int 87
+- 31% increased Energy Shield
+- Adds 19 to 27 Physical Damage to Attacks
+- +164 to maximum Life (dua mod, 132 dan 32)
+- Gain 64 Life per enemy killed
+- Leech 7,61% of Physical Attack Damage as Mana
+- 17% increased Magnitude of Ailments you inflict
+- Rune (Courtesan Mannan's Rune of Cruelty): 20% increased Magnitude of Damaging Ailments you inflict
+- Sementara: build target memakai gloves dengan +2 to Level of all Melee Skills
+
+### Tidak dipakai — Victory Touch (Spined Bracers, Rare, ilvl 58)
+
+- Dilepas 1 Januari 2027, diganti Demon Nails
 - Evasion 79, quality 0%
 - Requirement: level 38, Dex 42
 - Adds 6 to 9 Physical Damage to Attacks
@@ -689,8 +735,22 @@ Sisanya 6 Strength, 11 Dexterity, dan 9 Intelligence (import 1 Januari 2027, 17:
 - Gain 4 Mana per enemy killed
 - +10% to Lightning Resistance (baru, 27 Desember 2026)
 
-### Ring 2 — Corpse Finger (Unset Ring, Rare, ilvl 47)
+### Ring 2 — Chimeric Loop (Unset Ring, Rare, ilvl 80)
 
+- Dibeli 1 Januari 2027 seharga 15 Exalted (Instant Buyout, fee 13.053 gold), menggantikan Corpse Finger
+- Requirement: level 48
+- Implicit: Grants 1 additional Skill Slot (dipakai untuk War Banner, jadi slot itu hilang kalau ring dilepas)
+- Adds 5 to 13 Physical Damage to Attacks
+- +119 to maximum Life
+- 13% increased Cold Damage
+- +24 to Strength
+- +13% to all Elemental Resistances
+- +35% to Lightning Resistance
+- Sementara: build target memakai Unset Ring dengan mana leech dan satu Ruby Ring
+
+### Tidak dipakai — Corpse Finger (Unset Ring, Rare, ilvl 47)
+
+- Dilepas 1 Januari 2027, diganti Chimeric Loop
 - Dibeli 28 Desember 2026 seharga 1 Exalted (Instant Buyout), menggantikan Mind Loop
 - Requirement: level 44
 - Implicit: Grants 1 additional Skill Slot (dipakai untuk War Banner, jadi slot itu hilang kalau ring dilepas)
@@ -730,7 +790,7 @@ Isi kedua coin cocok dengan respons API 27 Desember 2026, 22:26. Di catatan ini 
 
 | Flask | Efek | Mod |
 |---|---|---|
-| Substantial Ultimate Life Flask of the Brewer (Magic, ilvl 79, quality +16%) | Recover 1.729 Life dalam 3 detik, 7 dari 75 charge per pakai | 62% increased Amount Recovered; 28% reduced Charges per use |
+| Substantial Ultimate Life Flask of the Brewer (Magic, ilvl 79, quality +17%) | Recover 1.729 Life dalam 3 detik, 7 dari 75 charge per pakai | 62% increased Amount Recovered; 28% reduced Charges per use |
 | Opaque Ultimate Mana Flask of the Copious (Magic, ilvl 67, quality 0%) | Recover 443 Mana dalam 3 detik, 10 dari 100 charge per pakai | 43% increased Amount Recovered; 34% increased maximum Charges |
 
 **Mana flask diganti lagi (import 1 Januari 2027, 13:41).** Yang baru memulihkan 443 mana dalam 3 detik, punya 100 charge (10 kali pakai), dan tidak lagi memotong life. Yang dilepas: Aged Ultimate Mana Flask of the Endless (Magic, ilvl 64, Recover 511 Mana dalam 3 detik, 10 dari 75 charge per pakai, 65% increased Mana Recovered, Removes 15% of Mana Recovered from Life when used, 41% increased Charges gained), yang memotong sekitar 77 life tiap dipakai.
@@ -781,21 +841,21 @@ Level di tabel adalah level gem, belum termasuk +2 to Level of all Melee Skills 
 
 | Skill | Level | Quality | Support | Socket kosong |
 |---|---|---|---|---|
-| Viper Strike (skill utama) | 15 (+2 = 17) | +20% | Deadly Poison II, Brutality II, Concentrated Area, Heavy Swing | 0 |
-| Dagger Stab | 16 (+2 = 18) | 0% | Brutality II, Concentrated Area, Rapid Attacks I, Heavy Swing | 0 |
+| Viper Strike (skill utama) | 15 (+2 = 17) | +20% | Deadly Poison II, Brutality II, Concentrated Area, Heavy Swing, Swift Affliction II | 0 (5 socket) |
+| Dagger Stab | 17 (+2 = 19) | 0% | Brutality II, Concentrated Area, Pursuit III, Heavy Swing | 0 |
 | Intimidate | 14 | 0% | Efficiency II, Magnified Area II | 0 (2 socket) |
-| Despair | 14 | 0% | Focused Curse, Efficiency II | 0 (2 socket) |
-| Viper's Bite | 15 (+2 = 17) | 0% | Deadly Poison II, Brutality II, Concentrated Area, Heavy Swing | 0 |
+| Despair | 14 | 0% | Focused Curse, Efficiency II, Heightened Curse | 0 (3 socket) |
+| Viper's Bite | 15 (+2 = 17) | +20% | Deadly Poison II, Brutality II, Concentrated Area, Heavy Swing | 0 |
 | Shroud | 14 (+2 = 16) | 0% | Efficiency II, Conceal, Cooldown Recovery II | 0 |
 | Whispers of the Damned | 15 | 0% | Magnified Area II, Prolonged Duration II, Tireless | 0 |
-| Withering Presence | 14 | 0% | Clarity I (10 Spirit) | 1 (sengaja kosong, Spirit habis) |
-| War Banner (di slot dari Corpse Finger) | 13 | 0% | Prolonged Duration II | 1 |
+| Withering Presence | 14 (+1 = 15) | 0% | Clarity I (10 Spirit), Chaos Mastery (tanpa Spirit) | 0 |
+| War Banner (di slot dari Chimeric Loop) | 13 | 0% | Prolonged Duration II | 1 |
 | Cobra Lash | 14 | 0% | Chain II, Rapid Attacks I, Multishot II | 0 |
 | Ethereal Knives | 14 | 0% | Impale, Rapid Attacks II | 0 |
-| Herald of Plague | 13 | 0% | — | 2 (sengaja kosong, Spirit habis) |
-| Shrapnel Trap (dari weapon swap) | 16 | 0% | Magnified Area I, Find Weakness | 2 (4 socket sejak level 15) |
+| Herald of Plague | 13 (+1 = 14) | 0% | Chaos Mastery (tanpa Spirit) | 1 |
+| Shrapnel Trap (dari weapon swap) | 17 | 0% | Magnified Area I, Find Weakness | 2 (4 socket sejak level 15) |
 
-Total socket support kosong: 6 (Withering Presence 1, War Banner 1, Herald of Plague 2, Shrapnel Trap 2). Satu support boleh dipakai di lebih dari satu skill: Brutality II dan Heavy Swing terpasang di tiga skill (Viper Strike, Dagger Stab, Viper's Bite), Efficiency II juga di tiga skill (Shroud, Intimidate, Despair), dan Prolonged Duration II di dua skill (Whispers of the Damned, War Banner).
+Total socket support kosong: 4 (War Banner 1, Herald of Plague 1, Shrapnel Trap 2). Satu support boleh dipakai di lebih dari satu skill: Brutality II dan Heavy Swing terpasang di tiga skill (Viper Strike, Dagger Stab, Viper's Bite), Efficiency II juga di tiga skill (Shroud, Intimidate, Despair), dan Prolonged Duration II di dua skill (Whispers of the Damned, War Banner).
 
 Perubahan sejak snapshot level 44: Dagger Stab dan Shrapnel Trap naik ke level 12, Viper's Bite, Shroud, dan Whispers of the Damned ke level 11, dan Shadow Extraction ke level 10. Ethereal Knives sempat dilepas dan diganti Withering Presence.
 
@@ -877,13 +937,32 @@ Perubahan dari import 1 Januari 2027, 13:41 ke 17:20 (level 70 ke 71):
 - Body armour diganti Woe Sanctuary dan trap di weapon swap diganti Rune Implement, lihat bagian Equipment. Satu passive point baru, lihat bagian Passive.
 - Gear lain, coin, flask, charm, jewel, dan semua support tidak berubah.
 
+Perubahan dari import 1 Januari 2027, 22:39 ke 2 Januari 2027, 10:43 (level 71 ke 72):
+
+- Dari stok Uncut Support Gem level V: **Heightened Curse** di Despair (socket ke-3 dari Lesser Jeweller's Orb), **Chaos Mastery** di Withering Presence dan Herald of Plague, **Pursuit III** di Dagger Stab menggantikan Rapid Attacks I.
+- Viper's Bite quality 0% ke 20% dengan Gemcutter's Prism. Demon Nails quality 0% ke 3%, life flask 16% ke 17%.
+- Dagger Stab dan Shrapnel Trap level 16 ke 17. Passive tree tidak berubah, jadi 1 poin dari level 72 belum dipakai.
+- Withering Touch belum berguna di Ethereal Knives: support itu butuh chaos damage, dan hit-nya di PoB tidak punya chaos damage.
+
+Perubahan dari import 1 Januari 2027, 17:50 ke 22:03 dan 22:26 (level 71):
+
+- **Viper Strike mendapat socket ke-5** (Perfect Jeweller's Orb) berisi **Swift Affliction II**.
+- Gloves diganti Demon Nails dengan Rune of Cruelty, lihat bagian Equipment. Delapan passive point dipindah, lihat bagian Passive.
+- Level semua gem, gear lain, coin, flask, charm, dan jewel tidak berubah.
+
 ## Passive
 
-- Poin passive biasa yang terpakai: **94** (import 1 Januari 2027, 17:20, level 71), naik 1 dari 93, cocok dengan satu level baru.
+- Poin passive biasa yang terpakai: **94** dari 95 (import 2 Januari 2027, 10:43, level 72). Jumlahnya tetap setelah refund, dan 1 poin dari level 72 belum dipakai.
+- **Tree diubah 1 Januari 2027 (import 22:26), 8 poin dipindah, persis "Refund pertama" di `upgrade.md`:**
+  - Dilepas: Intelligence 42379, Armour Break and Physical Damage 7294, From the Shadows, Attack Area (2), Tenfold Attacks, Attack Speed 50635, dan Careful Planning.
+  - Diambil: Attribute 26598 (Intelligence), 32701 (Dexterity), 29517 (Intelligence), 65009 (Strength), Poison Damage 35644, Faster Poison 45193, Poison Damage 4083, dan notable **Crippling Toxins** (25% increased Magnitude of Poison, 25% chance Maim terhadap musuh Poisoned).
+  - Hasilnya sama dengan perkiraan: Poison DPS 116.996 ke 131.985 (+12,8%), Hit DPS -11,1%, Total EHP -0,5%.
+  - Node attribute sekarang 19: 9 Intelligence, 5 Dexterity, 5 Strength.
+- Riwayat: import 17:20 juga 94 poin, naik 1 dari 93, cocok dengan satu level baru.
 - **Tree diubah 1 Januari 2027 (import 17:20), 1 poin, poin 13 rencana:** Armour Break and Physical Damage (Break 10% increased Armour, 6% increased Physical Damage), awal jalur Material Solidification. Poison DPS 73.868 ke 74.734 melawan boss (+1,2%).
 - **Tree diubah 1 Januari 2027 (import 13:41), 1 poin, persis poin 12 rencana:** Poison Damage kedua (10% increased Magnitude of Poison). Perkiraan 31 Desember untuk poin ini saja: Poison DPS 66.232 ke 69.356 melawan boss (+4,7%). Sisa kenaikan ke 73.868 berasal dari Viper Strike level 15.
 - **Tree diubah 31 Desember 2026, 2 poin, persis poin 10 dan 11 rencana:** Attribute diisi Intelligence (107 ke 112) dan Poison Damage (10% increased Magnitude of Poison). Dengan jewel yang sama, Poison DPS naik 63.108 ke 66.232 melawan boss (+5,0%) dan 45.345 ke 47.589 melawan musuh biasa (+4,9%).
-- **Poin berikutnya (level 72 ke atas, diubah 1 Januari 2027):** ikuti `upgrade.md`. Target akhirnya sekarang tree Shadowonehit (`shadowonehit.md`), jadi jalur Material Solidification dan Chakra of Thought tidak dilanjutkan. Yang pertama: refund 8 node lemah untuk Crippling Toxins (Poison DPS 74.734 ke 86.619 melawan boss, +15,9%), lalu Lasting Toxins dan Stacking Toxins.
+- **Poin berikutnya (level 72 ke atas, diubah 1 Januari 2027):** ikuti `upgrade.md`. Target akhirnya sekarang tree Shadowonehit (`shadowonehit.md`), jadi jalur Material Solidification dan Chakra of Thought tidak dilanjutkan. Refund untuk Crippling Toxins sudah selesai (22:26). Berikutnya Lasting Toxins (level 72–78), lalu Stacking Toxins (79–80).
 - Riwayat level 67 (import 30 Desember 2026, 00:15): 90 poin terpakai, naik 9 dari 81. Asalnya: 3 poin yang belum dipakai di level 65, 2 poin dari level 66 dan 67, dan 4 poin lain yang tidak terlihat sumbernya di import (kemungkinan dari quest). PoB tidak menunjukkan apakah masih ada poin yang belum dipakai, jadi cek di game.
 - **Tree diubah 30 Desember 2026 (import 00:15), 9 poin, persis poin 1–9 di "Rencana 20 poin dari level 65" (versi lama `upgrade.md`, git commit 5e210b7):**
   - Tiga Attribute diisi Intelligence (92 ke 107) dan satu Attribute diisi Strength (68 ke 73).
@@ -891,7 +970,7 @@ Perubahan dari import 1 Januari 2027, 13:41 ke 17:20 (level 70 ke 71):
   - Poison Duration (10% increased Poison Duration), lalu notable **Infused Edge** (15% increased Poison Duration, Recover 2% of maximum Mana on kill against enemies affected by Necrotic Poison).
   - Hasilnya sama dengan perkiraan rencana: Poison DPS 47.640 ke 59.112 melawan boss (+24,1%) dan 36.788 ke 41.359 melawan musuh biasa (+12,4%), Hit DPS 6.579 ke 7.817 melawan boss (+18,8%). Durasi poison 4,06 ke 4,76 detik.
   - Lanjutan rencana: poin 10–12, yaitu Attribute (cabang dari Attribute ketiga) dan dua Poison Damage (masing-masing 10% increased Magnitude of Poison). Poin 10 dan 11 diambil 31 Desember 2026, poin 12 diambil 1 Januari 2027.
-- Node attribute sekarang 16: 8 Intelligence, 4 Dexterity, 4 Strength (+5 masing-masing), di luar tiga tattoo quest.
+- Node attribute sebelum refund 22:26 ada 16: 8 Intelligence, 4 Dexterity, 4 Strength (+5 masing-masing), di luar tiga tattoo quest.
 - Riwayat level 65 (import 23:43): 81 poin terpakai dan 3 poin belum dipakai.
 - Tree diubah 28 Desember 2026 (import 15:19, level 62), 3 poin: Attribute di sebelah node Strength (diisi Intelligence, supaya Despair level 13 bisa dipakai), notable Finish the Job (25% increased Critical Damage Bonus against High Alert Enemies, 25% increased Critical Damage Bonus against Enemies that are on Low Life), dan Critical Damage di belakangnya (15% increased Critical Damage Bonus). Poison DPS 43.394 ke 44.822 (+3,3%), semuanya dari node Critical Damage, karena PoB menghitung bonus bersyarat Finish the Job 0.
 - Node attribute di level 65: 11, yaitu 4 Intelligence, 4 Dexterity, 3 Strength. Jumlah terbaru ada di atas.
@@ -1084,9 +1163,10 @@ Perubahan dari import 1 Januari 2027, 13:41 ke 17:20 (level 70 ke 71):
 
 ## Sumber data
 
-- Build PoB: `C:\Users\andre\Documents\Path of Building (PoE2)\Builds\01jan.xml` (disimpan 1 Jan 2027, 17:50; dibanding versi 17:24 hanya life flask yang berubah). Snapshot sebelumnya: `01jan.xml` versi 17:24 dan 13:41 (sudah tertimpa), `31des.xml` (disimpan 31 Des 2026, 11:08), `29des.xml` (disimpan 30 Des 2026, 00:15:39), `28des.xml` (disimpan 28 Des 2026, 23:43:33; versi 15:19 sudah tertimpa), `27des.xml` (disimpan 28 Des 2026, 00:43:48; versi 27 Des 2026 23:00, 22:27, dan 21:09 sudah tertimpa), `act5-version1.xml` (27 Des 2026, 18:24:17, salinannya ada di `pob/act5-version1.xml`), `26des.xml` (26 Des 2026, 00:10:23), `25des.xml` (25 Des 2026, 23:54:28) dan `24des.xml` (24 Des 2026, 19:36:06)
-- Respons API: `C:\Users\Andre\AppData\Roaming\Path of Building Community (PoE2)\poe_api_response.json` (file bertanggal 1 Jan 2027, 17:50)
-- Angka Offense dan Defense level 71 dihitung dengan engine PoB 0.28.1 dari `01jan.xml` versi 17:24 dengan cara yang sama seperti level 70, ditambah kondisi Energy Shield. Panel karakter di game berasal dari screenshot user, 1 Jan 2027.
+- Build PoB: `C:\Users\andre\Documents\Path of Building (PoE2)\Builds\02jan.xml` (disimpan 2 Jan 2027, 10:43). Snapshot sebelumnya: `01jan.xml` (disimpan 1 Jan 2027, 22:39) dan versi 22:26, 22:03, 17:50, 17:24, dan 13:41 (sudah tertimpa), `31des.xml` (disimpan 31 Des 2026, 11:08), `29des.xml` (disimpan 30 Des 2026, 00:15:39), `28des.xml` (disimpan 28 Des 2026, 23:43:33; versi 15:19 sudah tertimpa), `27des.xml` (disimpan 28 Des 2026, 00:43:48; versi 27 Des 2026 23:00, 22:27, dan 21:09 sudah tertimpa), `act5-version1.xml` (27 Des 2026, 18:24:17, salinannya ada di `pob/act5-version1.xml`), `26des.xml` (26 Des 2026, 00:10:23), `25des.xml` (25 Des 2026, 23:54:28) dan `24des.xml` (24 Des 2026, 19:36:06)
+- Respons API: `C:\Users\Andre\AppData\Roaming\Path of Building Community (PoE2)\poe_api_response.json` (dibaca versi 2 Jan 2027, 10:43)
+- Angka di "Ringkasan terbaru" dihitung dengan engine PoB 0.28.1 dari `01jan.xml` versi 22:03, 22:26, dan 22:39, lalu `02jan.xml`, dengan cara yang sama.
+- Angka Offense dan Defense level 71 (17:20 dan 17:50) dihitung dengan engine PoB 0.28.1 dari `01jan.xml` versi 17:24 dengan cara yang sama seperti level 70, ditambah kondisi Energy Shield. Panel karakter di game berasal dari screenshot user, 1 Jan 2027.
 - Angka Offense dan Defense level 70 dihitung dengan engine PoB 0.28.1 dari `01jan.xml` versi 13:41, setelah kedua coin ditambahkan, level musuh diisi 67, penalty diisi -60%, dan Viper Strike dipilih sebagai skill utama. Dagger Stab 26.184,74, sama persis dengan snapshot 31 Desember, karena skill itu tidak berubah.
 - Skenario pure physical dihitung di engine yang sama: tipe musuh "None", level musuh 70, 75, dan 80, damage musuh diisi physical saja (0 untuk tipe lain). Rumus armour dan stun, tabel damage monster, base flask, dan jeda pulse Withering Presence dari file data PoB 0.28.1. Mekaniknya dicocokkan dengan https://poe2db.tw/us/Armour, https://poe2db.tw/us/Stun, dan https://poe2db.tw/us/Stone_Charm (dibuka 1 Jan 2027).
 - Angka Offense dan Defense level 69 dihitung dengan engine PoB 0.28.1 dari `31des.xml`, setelah kedua coin ditambahkan, level musuh diisi 67, dan penalty diisi -60%. Hasilnya cocok dengan perhitungan 31 Desember dari `29des.xml` yang diberi jewel dan Heavy Swing: Dagger Stab 26.184,74 dan Hit DPS 7.771,91, sama persis.
